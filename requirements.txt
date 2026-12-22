@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+networkx
+torch>=2.4
+torch-geometric
+ipython
+jupyter

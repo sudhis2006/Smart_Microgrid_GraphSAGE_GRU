@@ -1,0 +1,2 @@
+*.slx binary
+*.ipynb text eol=lf
